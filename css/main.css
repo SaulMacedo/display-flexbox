@@ -21,33 +21,34 @@ h1 {
     border-radius: 8px;
     background-color: purple;
     padding: 32px;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.item {
+    margin: 12px;
+    padding: 12px;
+    height: 64px;
+    background-color: yellow;
 }
 
 .retangulo {
 
     width: 96px;
-    margin: 12px;
-    padding: 12px;
-    height: 64px;
-    background-color: yellow;
 }
 
 .quadrado {
 
     width: 64px;
-    margin: 12px;
-    padding: 12px;
-    height: 64px;
-    background-color: yellow;
+
 }
 
 .circulo {
     border-radius: 50%;
     width: 64px;
-    margin: 12px;
-    padding: 12px;
-    height: 64px;
-    background-color: yellow;
+
 }
 
 
